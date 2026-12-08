@@ -4,20 +4,6 @@
 
 SplitSnap is a full-stack prototype that turns a photo of a restaurant bill into a fair, live-split expense sheet. Photograph the receipt — AI extracts every line item, tax and tip — then tap items to hand them to friends and watch the totals settle in real time.
 
-<p align="center">
-  <img src="docs/screenshots/hero.png" alt="SplitSnap hero screen" width="820" />
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/items.png" alt="Tap &amp; assign board with live totals" width="530" />
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/mobile.png" alt="SplitSnap on a 375px phone" width="205" />
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/summary.png" alt="Settlement summary with receipt validation" width="820" />
-</p>
-
 ---
 
 ## Features
