@@ -1,0 +1,40 @@
+
+> splitsnap@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.3.194:3000
+✓ Ready in 234ms
+✓ Running next.config.ts took 37ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+ GET /?s=e80c4235-33e4-49bf-8a0c-86ba99340dd2 200 in 293ms (next.js: 121ms, application-code: 171ms)
+ GET /api/sessions/e80c4235-33e4-49bf-8a0c-86ba99340dd2 200 in 715ms (next.js: 688ms, application-code: 27ms)
+ GET /api/sessions/e80c4235-33e4-49bf-8a0c-86ba99340dd2 200 in 11ms (next.js: 6ms, application-code: 5ms)
+ GET / 200 in 80ms (next.js: 0.9ms, application-code: 79ms)
+ PUT /api/sessions/e80c4235-33e4-49bf-8a0c-86ba99340dd2 200 in 17ms (next.js: 7ms, application-code: 10ms)
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_font/geist-latin.woff2 from "preview-chat-948bfbd2-1067-4cba-b5f6-be6e354a826d.space-z.ai".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['preview-chat-948bfbd2-1067-4cba-b5f6-be6e354a826d.space-z.ai'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 30ms (next.js: 1.1ms, application-code: 29ms)
+ GET / 200 in 31ms (next.js: 1.1ms, application-code: 30ms)
+Route / is rendering with server caches disabled. Next.js skips Instant Navigation validation for this request, so you won't see its errors or insights. Component Metadata in React DevTools cannot reliably show which parts of the route Next.js can prerender or prefetch at runtime. Learn more: https://nextjs.org/docs/messages/cache-bypass-in-dev
+ GET / 200 in 41ms (next.js: 1.0ms, application-code: 40ms)
+ GET / 200 in 81ms (next.js: 3ms, application-code: 78ms)
+ POST /api/sessions 200 in 34ms (next.js: 24ms, application-code: 10ms)
+ GET / 200 in 33ms (next.js: 1.2ms, application-code: 32ms)
+ GET / 200 in 30ms (next.js: 1.0ms, application-code: 29ms)
+ GET / 200 in 88ms (next.js: 1.0ms, application-code: 87ms)
+ GET / 200 in 35ms (next.js: 1.4ms, application-code: 33ms)
+ GET / 200 in 28ms (next.js: 0.8ms, application-code: 28ms)
+ GET / 200 in 65ms (next.js: 0.7ms, application-code: 64ms)
